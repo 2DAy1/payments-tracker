@@ -252,8 +252,6 @@ python -m black --check .
 
 All examples in this repository are synthetic. Real bank statements, payer names, student names, generated reports, IDE settings, virtual environments, and temporary Excel files are excluded by `.gitignore`.
 
-Important: if a previous repository history contained private files, do not publish that history. Create a new clean repository and copy only the approved public files.
-
 ## Current Limitations
 
 - Bank format detection is heuristic and may need a small adapter for unusual exports.
@@ -268,17 +266,3 @@ Important: if a previous repository history contained private files, do not publ
 - Richer Excel formulas for lesson carryover tracking.
 - A small packaging setup for installation as `payments-tracker`.
 - More screenshots generated from synthetic data.
-
-## Suggested Repository Metadata
-
-Description:
-
-```text
-Local Python CLI for reconciling student payments from bank Excel statements into editable Excel reports.
-```
-
-Topics:
-
-```text
-python, pandas, openpyxl, excel-automation, cli, rapidfuzz, pytest, data-processing, portfolio-project
-```
